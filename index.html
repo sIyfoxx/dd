@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Денис — сайт-визитка</title>
-  <meta name="description" content="Денис: PHP и ядро 1С-Битрикс. Стек, учебный профиль и контакты.">
+  <title>Денис — PHP и ядро 1С-Битрикс</title>
+  <meta name="description" content="Денис пишет ядро 1С-Битрикс на PHP: модули, компоненты D7 и события.">
   <link rel="icon" href="images/mark.svg" type="image/svg+xml">
   <link rel="stylesheet" href="css/styles.css">
 </head>
@@ -12,107 +12,80 @@
   <a class="skip-link" href="#content">К содержанию</a>
 
   <header class="site-header">
-    <a class="brand" href="#home">Денис</a>
+    <a class="brand" href="#home">Каримов Денис</a>
     <nav class="site-nav" aria-label="Разделы страницы">
       <ul>
         <li><a href="#home">Главное</a></li>
         <li><a href="#about">О себе</a></li>
         <li><a href="#stack">Стек</a></li>
+        <li><a href="#skills">Навыки</a></li>
         <li><a href="#contacts">Контакты</a></li>
       </ul>
     </nav>
   </header>
 
   <main id="content">
-    <section class="hero" id="home" aria-labelledby="home-title">
-      <div>
-        <p class="kicker">PHP · ядро 1С-Битрикс</p>
+    <section class="poster" id="home" aria-labelledby="home-title">
+      <div class="poster-copy">
+        <p class="kicker">Ядро 1С-Битрикс на PHP</p>
         <h1 id="home-title">Денис</h1>
-        <p class="lead">Пишу на PHP внутри ядра 1С-Битрикс: модули, компоненты D7 и события. Публичную часть собираю так, чтобы она читалась и на телефоне.</p>
-        <ul class="stack-pills" aria-label="Коротко о стеке">
-          <li>PHP</li>
-          <li>1С-Битрикс</li>
-          <li>D7</li>
-          <li>Компоненты</li>
-          <li>ORM</li>
-          <li>HTML и CSS</li>
-        </ul>
+        <p class="rule" aria-hidden="true"></p>
+        <p class="sell">
+          пишет
+          <span class="swap">
+            <span>ядро</span>
+            <span>модули</span>
+            <span>компоненты</span>
+          </span>
+        </p>
+        <a class="cta" href="#contacts">Связаться со мной</a>
       </div>
-      <figure class="hero-mark">
-        <img src="images/mark.svg" width="640" height="480" alt="Иллюстрация визитки: карточка с текстовыми строками, цветная полоса и круглый знак на бумажном фоне">
-        <figcaption>Графический знак визитки — без фотографии, только разметка и цвет.</figcaption>
+      <figure class="mark">
+        <img src="images/mark.svg" width="640" height="480" alt="Графический знак: карточка с полосой и круглый символ на бумажном фоне">
       </figure>
     </section>
 
     <section class="panel" id="about" aria-labelledby="about-title">
-      <div class="split">
-        <div>
-          <h2 id="about-title">О себе</h2>
-          <div class="about-text">
-            <p>Я работаю с ядром 1С-Битрикс на PHP и смотрю, как страница доходит от адреса до модуля, компонента и ответа в браузер.</p>
-            <p>Интересно разбирать не готовый шаблон, а саму сборку: где подключается модуль, какой класс отдаёт данные и какое событие можно перехватить.</p>
-            <p>В коде держусь D7: пространства имён, ORM и обработчики. В шаблоне оставляю разметку, без запросов и бизнес-логики.</p>
-            <p>На узком экране проверяю публичную часть отдельно: меню остаётся на виду, а блоки встают в одну колонку.</p>
-            <p>Эта визитка собрана так же коротко: кто я, на чём пишу и как со мной связаться.</p>
-          </div>
-        </div>
-        <aside class="kernel-card" aria-labelledby="kernel-title">
-          <h2 id="kernel-title">В ядре</h2>
-          <ul class="kernel-list">
-            <li>
-              <h3>Модуль</h3>
-              <p>Где он подключается и какие классы ядра отдаёт наружу.</p>
-            </li>
-            <li>
-              <h3>Компонент</h3>
-              <p>class.php собирает данные, шаблон только их показывает.</p>
-            </li>
-            <li>
-              <h3>События</h3>
-              <p>Обработчики в init.php и в своём модуле, без правок ядра в лоб.</p>
-            </li>
-            <li>
-              <h3>Данные</h3>
-              <p>ORM и инфоблоки. Выборка живёт в классе, не в шаблоне.</p>
-            </li>
-          </ul>
-        </aside>
-      </div>
+      <h2 id="about-title">О себе</h2>
+      <p>Беру ядро 1С-Битрикс, а не готовый шаблон. Логика живёт в PHP-классе, шаблон только показывает данные. На телефоне страница остаётся такой же ясной.</p>
     </section>
 
     <section class="panel" id="stack" aria-labelledby="stack-title">
       <h2 id="stack-title">Стек</h2>
-      <p class="section-lead">На этом собираю логику ядра и то, что человек видит на странице.</p>
-      <ul class="skill-grid">
+      <ul class="stack-row">
+        <li>PHP</li>
+        <li>1С-Битрикс</li>
+        <li>D7</li>
+        <li>Компоненты</li>
+        <li>ORM</li>
+        <li>HTML / CSS</li>
+      </ul>
+    </section>
+
+    <section class="panel" id="skills" aria-labelledby="skills-title">
+      <h2 id="skills-title">Навыки</h2>
+      <ul class="skill-list">
         <li>
-          <h3>PHP</h3>
-          <p>Классы, пространства имён и обработчики, на которых стоит модуль.</p>
-        </li>
-        <li>
-          <h3>Ядро 1С-Битрикс</h3>
-          <p>D7, подключение модулей и проход запроса по ядру, а не только по шаблону.</p>
+          <h3>Ядро</h3>
+          <p>Прохожу запрос от адреса до класса модуля и вижу, где он подключается.</p>
         </li>
         <li>
           <h3>Компоненты</h3>
-          <p>Параметры, class.php, result_modifier и шаблон компонента.</p>
+          <p>class.php собирает данные, шаблон только их показывает.</p>
         </li>
         <li>
           <h3>События</h3>
-          <p>Подписка в init.php и в модуле, чтобы не переписывать файлы ядра.</p>
+          <p>Ловлю нужное в init.php и в своём модуле, файлы ядра не правлю.</p>
         </li>
         <li>
-          <h3>ORM и инфоблоки</h3>
-          <p>Выборки через D7 и данные инфоблоков без SQL в публичной части.</p>
-        </li>
-        <li>
-          <h3>HTML и CSS</h3>
-          <p>Семантическая вёрстка публичной части и сетка, которая сжимается на телефоне.</p>
+          <h3>Данные</h3>
+          <p>ORM и инфоблоки. SQL в публичный шаблон не кладу.</p>
         </li>
       </ul>
     </section>
 
     <section class="panel" id="contacts" aria-labelledby="contacts-title">
-      <h2 id="contacts-title">Контакты</h2>
+      <h2 id="contacts-title">На связи</h2>
       <address>
         <ul class="contact-list">
           <li>
@@ -127,19 +100,13 @@
               <span class="contact-value">github.com/sIyfoxx</span>
             </a>
           </li>
-          <li>
-            <a href="https://t.me/REPLACE_ME" target="_blank" rel="noopener noreferrer">
-              <span class="contact-label">Telegram</span>
-              <span class="contact-value">t.me/</span>
-            </a>
-          </li>
         </ul>
       </address>
     </section>
   </main>
 
   <footer class="site-footer">
-    <p>Денис · PHP и ядро 1С-Битрикс. Тексты и картинка лежат в репозитории, база данных не используется.</p>
+    <p>Денис · PHP · ядро 1С-Битрикс</p>
   </footer>
 </body>
 </html>
