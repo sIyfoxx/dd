@@ -461,3 +461,172 @@ address {
     transform: none;
   }
 }
+/* Панель «Примеры работ»: отступы, типографика, сетка */
+#portfolio {
+  padding: 2.2rem 0;
+  border-top: 1px solid var(--line);
+}
+
+#portfolio h2 {
+  margin: 0 0 1.8rem;
+  font-family: var(--serif);
+  font-size: clamp(1.8rem, 3vw, 2.3rem);
+  line-height: 1.1;
+}
+
+.partners-portfolio {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1.4rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+/* Карточка партнёра */
+.post {
+  padding: 1.6rem;
+  background: var(--paper-raised);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 100%;
+  animation: rise 0.6s ease both;
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+/* Задержки анимации для эффекта «волны» */
+.post:nth-child(2) { animation-delay: 0.08s; }
+.post:nth-child(3) { animation-delay: 0.16s; }
+
+.post p {
+  margin: 0 0 1rem;
+  color: var(--ink);
+  font-family: var(--serif);
+  font-weight: 700;
+  font-size: 1.25rem;
+}
+
+/* Ссылка-кнопка «Открыть сайт» */
+.post a {
+  display: inline-block;
+  text-decoration: none;
+  color: var(--teal);
+  text-decoration: none;
+  border-bottom: none;
+  font-family: var(--sans);
+  font-size: 0.95rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  padding-bottom: 0.1em;
+  transition: color 0.2s ease, border-color 0.2s ease;
+}
+.post img {
+  width: 300px;
+  height: 300px;
+  object-fit: cover;          /* обрезает лишнее, но сохраняет пропорции без искажений */
+  display: block;             /* убирает «дырку» под строчный элемент */
+}
+
+.post a:hover,
+.post a:focus-visible {
+  color: var(--copper);
+  border-bottom-color: var(--copper);
+}
+
+.post:hover {
+  transform: translateY(-4px);
+  border-color: var(--teal);
+}
+
+/* Адаптив: на мобильных карточки крупнее и без сетки в 2 колонки */
+@media (max-width: 600px) {
+  .partners-portfolio {
+    grid-template-columns: 1fr;
+  }
+
+  #portfolio h2 {
+    margin-bottom: 1.4rem;
+  }
+
+  .post {
+    padding: 1.3rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .post {
+    animation: none;
+  }
+}
+/* Ссылка-обёртка по всей карточке */
+.post-link {
+  display: block;
+  width: 100%;
+  height: 100%;
+  text-decoration: none;
+  color: var(--ink);
+  padding: 1.6rem;
+  box-sizing: border-box;
+  background: var(--paper-raised);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+/* Анимация появления карточки (оставляем как было) */
+.post {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  animation: rise 0.6s ease both;
+}
+.post:nth-child(2) { animation-delay: 0.08s; }
+.post:nth-child(3) { animation-delay: 0.16s; }
+
+/* Картинка внутри карточки */
+.post-link img {
+  width: 300px;
+  height: 300px;
+  object-fit: cover;
+  display: block;
+  margin-top: 1rem;
+  border-radius: 8px;
+}
+
+/* Заголовок внутри карточки */
+.post-link p {
+  margin: 0 0 0.75rem;
+  color: var(--ink);
+  font-family: var(--serif);
+  font-weight: 700;
+  font-size: 1.25rem;
+}
+
+/* Кнопка/подсказка «Перейти на сайт» */
+.post-link span {
+  display: inline-block;
+  margin-top: 0.8rem;
+  color: var(--teal);
+  font-family: var(--sans);
+  font-size: 0.95rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  border-bottom: 1px dashed var(--teal);
+  padding-bottom: 0.1em;
+}
+
+/* Эффект при наведении на карточку */
+.post-link:hover,
+.post-link:focus-visible {
+  transform: translateY(-4px);
+  border-color: var(--teal);
+}
+
+.post-link:hover span,
+.post-link:focus-visible span {
+  border-bottom-color: var(--copper);
+  color: var(--copper);
+}
